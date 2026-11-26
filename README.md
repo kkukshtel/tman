@@ -6,24 +6,10 @@ Run `tman` in a folder and it lists the tasks from `.vscode/tasks.json` and `tas
 Inside [Rex](https://www.superlogical.com/rex), each task opens in its own **floating pane** in tman's tab, so tman
 keeps running and you can start more tasks while the first is still going.
 
-```
-── tman ──────────────────────────────────────────
-~/Workspace/my-app
-● .vscode/tasks.json · 6 tasks
-Tasks open in Rex floating panes · watching for changes
-▶ Started build in a floating pane
+![tman listing a project's tasks, with a running watch task and a finished build in Rex floating panes](https://raw.githubusercontent.com/kkukshtel/tman/main/docs/tman.svg)
 
-Run a task
-
-  Build
-  > ★ build  dotnet build
-    pack  Build the global tool package into ./nupkg
-  Test
-    test  dotnet test
-  Other
-    serve ⟳  npm run dev
-  ↻ Refresh
-  ✕ Quit
+```sh
+dnx tman
 ```
 
 ## Running it

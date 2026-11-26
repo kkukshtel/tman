@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="696" viewBox="0 0 1280 696">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#1a1238"/></linearGradient>
+<filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#000" flood-opacity="0.55"/></filter>
+</defs>
+<rect width="1280" height="696" rx="20" fill="url(#bg)"/>
+<g filter="url(#shadow)"><rect x="36" y="36" width="1208" height="546" rx="12" fill="#0d1117" stroke="#30363d"/></g>
+<path d="M37,72 h1206" stroke="#21262d"/>
+<circle cx="56" cy="54.0" r="6" fill="#ff5f57"/>
+<circle cx="76" cy="54.0" r="6" fill="#febc2e"/>
+<circle cx="96" cy="54.0" r="6" fill="#28c840"/>
+<text x="640.0" y="58.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#7d8590">tman — ~/code/my-app</text>
+<g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14" fill="#d1d7e0">
+<text x="56" y="102" xml:space="preserve"><tspan fill="#4d5562">── </tspan><tspan fill="#2fb4ff" font-weight="700">tman</tspan><tspan fill="#4d5562"> ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────</tspan></text>
+<text x="56" y="122" xml:space="preserve"><tspan fill="#7d8590">~/code/my-app</tspan></text>
+<text x="56" y="142" xml:space="preserve"><tspan fill="#3fb950">●</tspan> .vscode/tasks.json <tspan fill="#7d8590">· 7 tasks</tspan></text>
+<text x="56" y="162" xml:space="preserve"><tspan fill="#7d8590">Tasks open in Rex floating panes · watching for changes</tspan></text>
+<text x="56" y="182" xml:space="preserve"><tspan fill="#3fb950">▶</tspan> Started build in a floating pane</text>
+<text x="56" y="202" xml:space="preserve"></text>
+<text x="56" y="222" xml:space="preserve"><tspan font-weight="700">Run a task</tspan></text>
+<text x="56" y="242" xml:space="preserve"></text>
+<text x="56" y="262" xml:space="preserve"><tspan fill="#7d8590">  </tspan><tspan fill="#b1bac4" font-weight="700">Build</tspan></text>
+<text x="56" y="282" xml:space="preserve"><tspan fill="#2fb4ff" font-weight="700">  &gt; ★ build  dotnet build</tspan></text>
+<text x="56" y="302" xml:space="preserve">    watch<tspan fill="#7d8590"> ⟳  dotnet watch run</tspan></text>
+<text x="56" y="322" xml:space="preserve">    publish<tspan fill="#7d8590">  Self-contained release build</tspan></text>
+<text x="56" y="342" xml:space="preserve"><tspan fill="#7d8590">  </tspan><tspan fill="#b1bac4" font-weight="700">Test</tspan></text>
+<text x="56" y="362" xml:space="preserve">    <tspan fill="#e3b341">★ </tspan>test<tspan fill="#7d8590">  dotnet test</tspan></text>
+<text x="56" y="382" xml:space="preserve"><tspan fill="#7d8590">  </tspan><tspan fill="#b1bac4" font-weight="700">Other</tspan></text>
+<text x="56" y="402" xml:space="preserve">    lint<tspan fill="#7d8590">  Check formatting</tspan></text>
+<text x="56" y="422" xml:space="preserve">    db: migrate<tspan fill="#7d8590">  Apply EF Core migrations</tspan></text>
+<text x="56" y="442" xml:space="preserve">    ci<tspan fill="#7d8590">  lint → build → test</tspan></text>
+<text x="56" y="462" xml:space="preserve">  <tspan fill="#2fb4ff">↻</tspan> Refresh</text>
+<text x="56" y="482" xml:space="preserve">  <tspan fill="#7d8590">✕ Quit</tspan></text>
+<text x="56" y="502" xml:space="preserve"></text>
+<text x="56" y="522" xml:space="preserve"><tspan fill="#7d8590">(type to filter)</tspan></text>
+</g>
+<g filter="url(#shadow)">
+<rect x="540" y="90" width="666" height="268" rx="10" fill="#151b23" stroke="#3d444d" stroke-width="1"/>
+</g>
+<path d="M541,120 h664" stroke="#2a313c"/>
+<circle cx="556" cy="105.0" r="4" fill="#3fb950"/>
+<text x="568" y="109.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#b1bac4">watch</text>
+<text x="1192" y="109.5" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#6e7681">floating pane</text>
+<clipPath id="clip-watch"><rect x="541" y="120" width="664" height="237"/></clipPath>
+<g clip-path="url(#clip-watch)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14" fill="#d1d7e0">
+<text x="554" y="142" xml:space="preserve"><tspan fill="#39c5cf" font-weight="700">▶ watch</tspan></text>
+<text x="554" y="162" xml:space="preserve"><tspan fill-opacity="0.55">  dotnet watch run</tspan></text>
+<text x="554" y="182" xml:space="preserve"></text>
+<text x="554" y="202" xml:space="preserve"><tspan fill="#7d8590">dotnet watch 🔥 </tspan>Hot reload enabled. For a list of supported edits, see http</text>
+<text x="554" y="222" xml:space="preserve">s://aka.ms/dotnet/hot-reload.</text>
+<text x="554" y="242" xml:space="preserve"><tspan fill="#7d8590">dotnet watch 💡 </tspan>Press Ctrl+R to restart.</text>
+<text x="554" y="262" xml:space="preserve"><tspan fill="#7d8590">dotnet watch 🔨 </tspan>Building ~/code/my-app/MyApp.csproj ...</text>
+<text x="554" y="282" xml:space="preserve"><tspan fill="#7d8590">dotnet watch 🔨 </tspan>Build succeeded: ~/code/my-app/MyApp.csproj</text>
+<text x="554" y="302" xml:space="preserve">Using launch settings from ~/code/my-app/Properties/launchSettings.json...</text>
+<text x="554" y="322" xml:space="preserve">info: Microsoft.Hosting.Lifetime[14]</text>
+<text x="554" y="342" xml:space="preserve">      Now listening on: http://localhost:5052</text>
+<text x="554" y="362" xml:space="preserve">info: Microsoft.Hosting.Lifetime[0]</text>
+<text x="554" y="382" xml:space="preserve">      Application started. Press Ctrl+C to shut down.</text>
+<text x="554" y="402" xml:space="preserve">info: Microsoft.Hosting.Lifetime[0]</text>
+<text x="554" y="422" xml:space="preserve">      Hosting environment: Development</text>
+<text x="554" y="442" xml:space="preserve">info: Microsoft.Hosting.Lifetime[0]</text>
+<text x="554" y="462" xml:space="preserve">      Content root path: ~/code/my-app</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="606" y="306" width="598" height="252" rx="10" fill="#151b23" stroke="#2f81f7" stroke-width="1.5"/>
+</g>
+<path d="M607,336 h596" stroke="#2a313c"/>
+<circle cx="622" cy="321.0" r="4" fill="#2f81f7"/>
+<text x="634" y="325.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#b1bac4">build</text>
+<text x="1190" y="325.5" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#6e7681">floating pane</text>
+<clipPath id="clip-build"><rect x="607" y="336" width="596" height="221"/></clipPath>
+<g clip-path="url(#clip-build)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14" fill="#d1d7e0">
+<text x="620" y="358" xml:space="preserve"><tspan fill="#39c5cf" font-weight="700">▶ build</tspan></text>
+<text x="620" y="378" xml:space="preserve"><tspan fill-opacity="0.55">  dotnet build</tspan></text>
+<text x="620" y="398" xml:space="preserve"></text>
+<text x="620" y="418" xml:space="preserve">Restore complete (2.7s)</text>
+<text x="620" y="438" xml:space="preserve">  MyApp <tspan fill="#39c5cf" font-weight="700">net10.0</tspan> <tspan fill="#3fb950" font-weight="700">succeeded</tspan> (0.7s) → bin/Debug/net10.0/MyApp.dll</text>
+<text x="620" y="458" xml:space="preserve"></text>
+<text x="620" y="478" xml:space="preserve">Build <tspan fill="#3fb950" font-weight="700">succeeded</tspan> in 4.5s</text>
+<text x="620" y="498" xml:space="preserve"></text>
+<text x="620" y="518" xml:space="preserve"><tspan fill="#3fb950" font-weight="700">✓ build finished</tspan></text>
+<text x="620" y="538" xml:space="preserve"><tspan fill-opacity="0.55">Press Enter to close this pane…</tspan></text>
+</g>
+<circle cx="58.0" cy="636" r="14" fill="#2f81f7" fill-opacity="0.18" stroke="#2f81f7" stroke-opacity="0.6"/>
+<text x="58.0" y="641" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#79c0ff">1</text>
+<text x="84.0" y="634" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#e6edf3">Pick a task</text>
+<text x="84.0" y="655" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e">Reads .vscode/tasks.json, with search</text>
+<circle cx="460.6666666666667" cy="636" r="14" fill="#2f81f7" fill-opacity="0.18" stroke="#2f81f7" stroke-opacity="0.6"/>
+<text x="460.6666666666667" y="641" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#79c0ff">2</text>
+<text x="486.6666666666667" y="634" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#e6edf3">It opens in a floating pane</text>
+<text x="486.6666666666667" y="655" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e">tman stays open, so start as many as you like</text>
+<circle cx="863.3333333333334" cy="636" r="14" fill="#2f81f7" fill-opacity="0.18" stroke="#2f81f7" stroke-opacity="0.6"/>
+<text x="863.3333333333334" y="641" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#79c0ff">3</text>
+<text x="889.3333333333334" y="634" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#e6edf3">Edit tasks.json</text>
+<text x="889.3333333333334" y="655" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e">The list updates live, no restart</text>
+</svg>
