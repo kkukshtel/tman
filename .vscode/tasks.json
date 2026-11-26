@@ -1,0 +1,43 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build",
+      "type": "process",
+      "command": "dotnet",
+      "args": ["build", "${workspaceFolder}/Tman.csproj"],
+      "group": { "kind": "build", "isDefault": true },
+      "detail": "dotnet build"
+    },
+    {
+      "label": "pack",
+      "type": "process",
+      "command": "dotnet",
+      "args": ["pack", "${workspaceFolder}/Tman.csproj", "-c", "Release"],
+      "group": "build",
+      "detail": "Build the global tool package into ./nupkg"
+    },
+    {
+      "label": "install tool",
+      "type": "shell",
+      "command": "dotnet tool install -g tman --add-source ./nupkg || dotnet tool update -g tman --add-source ./nupkg",
+      "dependsOn": "pack",
+      "detail": "Install (or update) tman as a global dotnet tool"
+    },
+    {
+      "label": "tman --list",
+      "type": "process",
+      "command": "dotnet",
+      "args": ["run", "--project", "${workspaceFolder}/Tman.csproj", "--", "--list", "${input:dir}"],
+      "detail": "List the tasks in another folder"
+    }
+  ],
+  "inputs": [
+    {
+      "id": "dir",
+      "type": "promptString",
+      "description": "Folder to list",
+      "default": "."
+    }
+  ]
+}

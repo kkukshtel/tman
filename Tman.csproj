@@ -1,0 +1,25 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>tman</AssemblyName>
+    <RootNamespace>Tman</RootNamespace>
+    <InvariantGlobalization>true</InvariantGlobalization>
+
+    <!-- `dotnet pack` produces a global tool package in ./nupkg (see README). -->
+    <PackAsTool>true</PackAsTool>
+    <ToolCommandName>tman</ToolCommandName>
+    <PackageId>tman</PackageId>
+    <Version>0.1.0</Version>
+    <Description>Pick and run VS Code tasks.json tasks from the terminal, in Rex floating panes.</Description>
+    <PackageOutputPath>./nupkg</PackageOutputPath>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Spectre.Console" Version="0.57.2" />
+  </ItemGroup>
+
+</Project>
