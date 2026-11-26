@@ -2,24 +2,41 @@
 
   <PropertyGroup>
     <OutputType>Exe</OutputType>
+    <!-- Target the LTS and roll forward, so the tool runs on whichever .NET 10+ runtime the user has.
+         Tools don't roll forward across major versions by default. -->
     <TargetFramework>net10.0</TargetFramework>
+    <RollForward>Major</RollForward>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <AssemblyName>tman</AssemblyName>
     <RootNamespace>Tman</RootNamespace>
     <InvariantGlobalization>true</InvariantGlobalization>
 
-    <!-- `dotnet pack` produces a global tool package in ./nupkg (see README). -->
+    <!-- `dnx tman` runs it one-shot; `dotnet tool install -g tman` installs it. -->
     <PackAsTool>true</PackAsTool>
     <ToolCommandName>tman</ToolCommandName>
     <PackageId>tman</PackageId>
-    <Version>0.1.0</Version>
-    <Description>Pick and run VS Code tasks.json tasks from the terminal, in Rex floating panes.</Description>
-    <PackageOutputPath>./nupkg</PackageOutputPath>
+    <!-- Release versions come from the git tag: pushing vX.Y.Z publishes X.Y.Z (see
+         .github/workflows/publish.yml). This only names packages from local builds. -->
+    <Version>0.0.0-local</Version>
+    <Authors>Kyle Kukshtel</Authors>
+    <Company>Afterschool Studio</Company>
+    <Description>Pick and run VS Code tasks.json tasks from the terminal. Tasks open in Rex floating panes, and the list reloads as tasks.json changes.</Description>
+    <PackageTags>vscode;tasks;tasks.json;cli;terminal;spectre-console;rex</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://github.com/kkukshtel/tman</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/kkukshtel/tman</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageOutputPath>artifacts</PackageOutputPath>
   </PropertyGroup>
 
   <ItemGroup>
     <PackageReference Include="Spectre.Console" Version="0.57.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="README.md" Pack="true" PackagePath="/" />
   </ItemGroup>
 
 </Project>

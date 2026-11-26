@@ -28,25 +28,40 @@ Run a task
 
 ## Running it
 
-Requires the [.NET 10 SDK](https://dotnet.microsoft.com/download).
+Requires the [.NET 10 SDK](https://dotnet.microsoft.com/download) or later. tman is published on
+[nuget.org](https://www.nuget.org/packages/tman) as a .NET tool, so `dnx` runs it without installing anything:
+
+```sh
+cd my-project
+dnx tman            # run it in the folder whose tasks you want
+dnx tman ../api     # or point it at a folder or a tasks.json file
+```
+
+Or install it as a `tman` command:
+
+```sh
+dotnet tool install -g tman   # later: dotnet tool update -g tman
+```
+
+To run it from source:
 
 ```sh
 git clone https://github.com/kkukshtel/tman
 cd my-project
-dotnet run --project ../tman            # run it in the folder whose tasks you want
-dotnet run --project ../tman -- ../api  # or point it at a folder or a tasks.json file
+dotnet run --project ../tman
 ```
 
-To install it as a global `tman` command:
+### Releasing
+
+Pushing a version tag publishes that version to nuget.org through
+[`.github/workflows/publish.yml`](.github/workflows/publish.yml):
 
 ```sh
-dotnet pack -c Release
-dotnet tool install -g tman --add-source ./nupkg
+git tag v0.1.0 && git push origin v0.1.0
 ```
 
-To update an installed copy, bump `<Version>` in `Tman.csproj`, pack again, and run
-`dotnet tool update -g tman --add-source ./nupkg`. NuGet caches packages by version, so repacking the same
-version doesn't replace the installed copy. tman's own `.vscode/tasks.json` has `pack` and `install tool` tasks.
+The tag sets the package version. The `<Version>` in `Tman.csproj` only names local builds. tman's own
+`.vscode/tasks.json` has a `release` task that asks for the version and pushes the tag.
 
 ## Using it
 

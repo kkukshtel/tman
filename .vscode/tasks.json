@@ -15,14 +15,13 @@
       "command": "dotnet",
       "args": ["pack", "${workspaceFolder}/Tman.csproj", "-c", "Release"],
       "group": "build",
-      "detail": "Build the global tool package into ./nupkg"
+      "detail": "Build the tool package into ./artifacts"
     },
     {
-      "label": "install tool",
+      "label": "release",
       "type": "shell",
-      "command": "dotnet tool install -g tman --add-source ./nupkg || dotnet tool update -g tman --add-source ./nupkg",
-      "dependsOn": "pack",
-      "detail": "Install (or update) tman as a global dotnet tool"
+      "command": "git tag v${input:version} && git push origin v${input:version}",
+      "detail": "Tag a version and push it; GitHub Actions publishes it to nuget.org"
     },
     {
       "label": "tman --list",
@@ -33,6 +32,11 @@
     }
   ],
   "inputs": [
+    {
+      "id": "version",
+      "type": "promptString",
+      "description": "Version to release (without the v), e.g. 0.1.0"
+    },
     {
       "id": "dir",
       "type": "promptString",
